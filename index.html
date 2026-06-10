@@ -223,7 +223,7 @@
     let idx;
     do { idx = Math.floor(Math.random() * verses.length); }
     while (idx === lastIndex && verses.length > 1);
-    lastIndex = idx;
+    lastIndex = idx; 
 
     const v = verses[idx];
     document.getElementById('verse-ref').textContent = v.ref;
